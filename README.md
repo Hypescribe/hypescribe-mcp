@@ -20,8 +20,12 @@ Streamable HTTP, OAuth 2.1 with PKCE (your client opens a browser once to sign i
 | ChatGPT | Settings → Connectors → Create → `https://app.hypescribe.com/mcp` |
 | Claude Code | `claude mcp add --transport http hypescribe https://app.hypescribe.com/mcp` |
 | Codex CLI | `codex mcp add hypescribe --url https://app.hypescribe.com/mcp` |
-| Cursor, VS Code, others | Add a remote (HTTP) MCP server with the URL above |
+| Cursor (chats on your computer) | Settings → MCP → New MCP server → `https://app.hypescribe.com/mcp` |
+| Cursor (Cloud chats) | [cursor.com/agents](https://cursor.com/agents) → MCP → add `https://app.hypescribe.com/mcp` |
+| VS Code, others | Add a remote (HTTP) MCP server with the URL above |
 | Clients that only run local commands | `npx -y hypescribe-mcp` (a stdio bridge to the hosted server, in this package) |
+
+In Cursor, Cloud chats don't read your local `mcp.json`. If a Cloud chat says HypeScribe isn't connected, add it at cursor.com/agents too, or switch the chat to run on your computer.
 
 Full, per-client instructions: [setup skill](skills/hypescribe-setup/SKILL.md), or point your agent at <https://app.hypescribe.com/llms.txt>.
 
